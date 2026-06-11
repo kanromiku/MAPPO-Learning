@@ -1,0 +1,8 @@
+numpy
+torch
+matplotlib
+pillow
+gymnasium
+pettingzoo
+magent2
+tensorboard
